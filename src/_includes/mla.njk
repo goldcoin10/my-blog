@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  {% include "head.njk" %}
+  <link rel="stylesheet" href="/css/mla.css">
+<body>
+  <div class="mla-title">
+    <h1>{{ title }}</h1>
+    <h2>{{ "by " ~ author or "" }}</h2>
+    <p>last edited {{page.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) }}</p>
+    <img src="{{ image or "" }}" alt="{{ image-alt or image }}"/>
+    <small><b>{{ image_license or "" }}</b></small>
+  </div>
+  <article>
+    <div class="mla-header">
+      <p>{{ author }}</p>
+      <p>{{ instructor }}</p>
+      <p>{{ course }}</p>
+      <p>{{page.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) }}</p>
+      <p style="display: flex; justify-content: center; align-items: center;">{{ title }}</p>
+    </div>
+
+    <div class="mla-body">
+      {{ content | safe }}
+    </div>
+  </article>
+  <div class="no-print" style="display: flex; justify-content: center; align-items: center;">
+    {% include "footer.njk" %}
+  </div>
+
+  <div class="right-side">
+    <ul>
+      <h1 class="mla-title">More posts?</h1>
+    </ul>
+    {% include "posts.njk" %}
+    {% if "private" in tags %}
+      {% include "private-posts.njk" %}
+    {% endif %}
+  </div>
+</body>
+</html>

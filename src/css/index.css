@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background-color: #0d0e11;
+  font-family: "Geist Mono", monospace;
+  color: #f4f1ea
+}
+
+a {
+  color: #d94862;
+}
+
+a:hover {
+  color: #1d7a85;
+}
+
+div:has(marquee) {
+  width: 100%;
+  order: 99;
+}
+

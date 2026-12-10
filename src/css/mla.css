@@ -1,0 +1,101 @@
+@import "index.css";
+
+body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 0;
+  padding: 4rem 0.5in;
+}
+
+header, .mla-title {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1rem auto;
+}
+
+article {
+  flex: 1 1 32rem;
+  max-width: 8.5in;
+  font-size: 12pt;
+  line-height: 2;
+  background-color: #191b22;
+  color: #f4f1ea;
+  margin: 0;
+  padding: 1.5rem 2rem;
+  border: 2px solid #333;
+}
+
+article p {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+.right-side {
+  flex: 1 1 32rem;
+  max-width: 100%;
+  padding: 1rem 1.5rem;
+  border: 2px solid #333;
+  background-color: #191b22;
+}
+
+.mla-header {
+  margin: 0;
+  text-indent: 0;
+}
+
+.mla-body p {
+  text-indent: 0.5in;
+  margin: 0;
+}
+
+.mla-body blockquote {
+  margin: 0 0 0 0.5in;
+  padding: 0;
+}
+
+.mla-body blockquote p {
+  text-indent: 0;
+}
+
+.mla-bottom {
+  padding: revert-layer;
+}
+
+.mla-bottom h2 {
+  text-align: center;
+  font-size: 12pt;
+  font-weight: normal;
+  margin-top: 1em;
+}
+
+.mla-bottom ul,
+.mla-bottom p {
+  list-style: none;
+  margin-left: 0.5in;
+}
+
+@media print {
+  body {
+    display: block;
+    margin: 0;
+    padding: 0;
+    max-width: 100%;
+    background-color: #ffffff;
+  }
+  article {
+    border: none
+  }
+  nav, .no-print, .right-side, .footer, .mla-title{
+    display: none;
+  }
+}
