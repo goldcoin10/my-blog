@@ -1,4 +1,4 @@
-# my-blog-lol
+# my-blog
 
 ## some words of advice
 
@@ -17,7 +17,7 @@ bun dev
 To build:
 
 ```bash
-bun static
+bun run build
 ```
 
 ## the actual readme
