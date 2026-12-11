@@ -1,6 +1,6 @@
 ---
 title: Lorem Ipsum
-tags: [ post, blog ]
+tags: [ blog ]
 author: Joe Shmoe
 instructor: John Doe
 layout: mla.njk

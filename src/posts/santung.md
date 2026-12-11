@@ -4,6 +4,8 @@ tags: [ post, blog ]
 author: hostmaster
 layout: mla.njk
 date: 2026-12-07
+image: /assets/santung.jpg
+image_license: Weegee010, CC BY-SA 4.0, via Wikimedia Commons
 templateEngineOverride: njk,md
 ---
 

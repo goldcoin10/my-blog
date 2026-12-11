@@ -1,6 +1,11 @@
 <div class="footer">
+    {% if (tags and "private" in tags) %}
+        <a href="/hidden">&larr; Back to Posts for Mr. Garcia</a>
+    {% endif %}
+    <br>
     {% if (tags == "blog") or (tags and "blog" in tags) or (page.url != "/") %}
         <a href="/">&larr; Back to Mainpage</a>
     {% endif %}
+    <br>
     <h5><marquee>made by vincent</marquee></h5>
 </div>

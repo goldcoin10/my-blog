@@ -5,7 +5,7 @@ author: Vincent Domingo
 instructor: Manolete Garcia
 course: English Language Arts
 layout: mla.njk
-date: 2026-12-09
+date: 2026-12-10
 templateEngineOverride: njk,md
 image: /assets/duwende.png
 image-alt: duwende

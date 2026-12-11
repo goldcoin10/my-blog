@@ -6,7 +6,7 @@
   <div class="mla-title">
     <h1>{{ title }}</h1>
     <h2>{{ "by " ~ author or "" }}</h2>
-    <p>last edited {{page.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) }}</p>
+    <p>last edited {{page.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) }}</p>
     <img src="{{ image or "" }}" alt="{{ image-alt or image }}"/>
     <small><b>{{ image_license or "" }}</b></small>
   </div>
@@ -15,7 +15,7 @@
       <p>{{ author }}</p>
       <p>{{ instructor }}</p>
       <p>{{ course }}</p>
-      <p>{{page.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) }}</p>
+      <p>{{page.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) }}</p>
       <p style="display: flex; justify-content: center; align-items: center;">{{ title }}</p>
     </div>
 
