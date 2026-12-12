@@ -58,6 +58,11 @@ article p {
   margin: 0;
 }
 
+.mla-body h3 {
+  text-align: center;
+  margin: 0;
+}
+
 .mla-body blockquote {
   margin: 0 0 0 0.5in;
   padding: 0;
