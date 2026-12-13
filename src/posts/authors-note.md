@@ -6,6 +6,9 @@ instructor: Manolete Garcia
 course: English Lanugage Arts
 layout: mla.njk
 date: 2026-12-10
+image: /assets/duwende.png
+image-alt: duwende
+image_license: "'Duende' by Diego Dacal is licensed under CC BY-SA 2.0"
 templateEngineOverride: njk,md
 ---
 

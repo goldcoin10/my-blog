@@ -1,5 +1,5 @@
 ---
-title: Mashed Potatoes
+title: Potatoes Aligot
 tags: [ post, blog ]
 author: hostmaster
 layout: mla.njk
@@ -30,3 +30,8 @@ This is a page to show you how to make my take of potatoes aligot (basically fan
 4. Add cream and seasoning to your liking.
 5. Serve your wonderful creation to your guests.
 
+<div class="mla-bottom">
+    <h2>Footnotes</h2>
+    <p><b><i>This dish is EXTREMELY perishable, it can spoil in a few hours if unrefrigerated!</b></i></p>
+    <p>Also no image because I was rushing making this at Thanksgiving.</p>
+</div>

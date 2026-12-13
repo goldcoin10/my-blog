@@ -1,5 +1,5 @@
 ---
-title: Ung Duwende
+title: "Duwende: Unseen Giant"
 tags: [ private, blog ]
 author: Vincent Domingo
 instructor: Manolete Garcia
