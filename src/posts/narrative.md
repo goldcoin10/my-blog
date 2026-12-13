@@ -12,8 +12,6 @@ image-alt: duwende
 image_license: "'Duende' by Diego Dacal is licensed under CC BY-SA 2.0"
 ---
 
-El Duwende: “Los enanos son unos chismosos, siempre se enteran de todo.”  
-The Dwarf: “The dwarves are gossips, they always know.”
 
 After the whole debacle with Chencho, we were all drained from our endless walking towards Abuelita Remedios’ house. The whole night had almost passed, so it was almost daybreak, but it was still too dark to see even five feet ahead. Even with our worn state, we still managed to continue a mile in the dimly glowing desert until Delia accidentally stepped on something.
 
